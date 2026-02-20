@@ -49,7 +49,7 @@ Executed using the host OS:
 ### Run the Shell
 
 ```bash
-cd Pysh
+cd Shell
 python main.py
 ```
 
