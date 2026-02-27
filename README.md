@@ -55,3 +55,5 @@ python main.py
 
 ## Author
 Love Kumar Chaudhary
+
+## OPEN TO CONTRIBUTE
